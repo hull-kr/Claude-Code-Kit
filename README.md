@@ -36,8 +36,6 @@ Instead of typing `/remote-control`, `/bg`, `/rename`, `claude --resume` or `cla
 
 > CCKit is an independent project. It is not made by, affiliated with, or endorsed by Anthropic.
 > The app is free to use, but the source code is not published.
->
-> **About the screenshots:** apart from the panel image above, the screenshots below were taken in the Korean interface. The English interface has the same layout; the button names used in this guide are the English ones.
 
 ---
 
@@ -82,7 +80,7 @@ The app starts in Korean. To switch to English, open **설정** (Settings) at th
 - Download **progress** and install progress are shown on screen
 - Anything already installed is **listed as "Installed" with its version and left unchecked**. Tick it to reinstall the latest release
 
-<img src="docs/images/setup-tasks.png" width="820" alt="Choosing prerequisites in the installer">
+<img src="docs/images/en/setup-tasks.png" width="820" alt="Choosing prerequisites in the installer">
 
 > 💡 **Claude Code is installed here too.** You do not need to install it beforehand.
 > If Windows Terminal is missing, it is installed automatically.
@@ -93,7 +91,7 @@ If `claude` or `node` is reported as not found, **close the terminal and open a 
 
 If that does not help, click **Register / repair PATH** in **Settings**. It searches the standard locations, winget install locations and per-user install folders, and adds everything it finds to PATH.
 
-<img src="docs/images/settings-prereq.png" width="820" alt="Settings - prerequisites">
+<img src="docs/images/en/settings-prereq.png" width="820" alt="Settings - prerequisites">
 
 The Settings screen shows, for each program, **whether it is installed, its version and whether it is the latest**. **Reinstall** replaces it with the latest release at any time.
 
@@ -132,7 +130,7 @@ The Settings screen shows, for each program, **whether it is installed, its vers
 ### 🖼️ Image paste
 Take a screenshot (`Win`+`Shift`+`S`), then press **`Ctrl`+`Shift`+`V`** in the terminal. The clipboard image is saved in the current folder and its path is typed for you.
 
-<img src="docs/images/image-paste.png" width="820" alt="Image paste">
+<img src="docs/images/en/image-paste.png" width="820" alt="Image paste">
 
 ### 🗂️ Control panel
 - **Tabs:** ★Managed / ●Open / ○Closed / ▦All / ⚙Settings / ?User Guide
@@ -142,7 +140,7 @@ Take a screenshot (`Win`+`Shift`+`S`), then press **`Ctrl`+`Shift`+`V`** in the 
 - **Type column:** `fg` (open in a terminal window), `● bg` (background), `App` (desktop app) or Closed. Hover to see the full name. For a closed session, hover over the State column to see when it was closed
 - The **All** tab shows open and closed sessions together (open or delete closed sessions, **Clean empty** removes sessions with no conversation)
 
-<img src="docs/images/all-sessions.png" width="820" alt="All sessions tab">
+<img src="docs/images/en/all-sessions.png" width="820" alt="All sessions tab">
 
 ### 🖱️ Right-click menu
 **Right-click** a session row to see everything you can do with that session, grouped together. Only the items that fit its current state appear (for example **Remote off** when remote control is on, **Remove from Managed** for a managed session).
@@ -153,18 +151,18 @@ Take a screenshot (`Win`+`Shift`+`S`), then press **`Ctrl`+`Shift`+`V`** in the 
 - **Change state** - Restart session (close and reopen at once), Remote on/off, Add to / Remove from Managed, To bg
 - **Close/Delete** - kept apart at the bottom
 
-<img src="docs/images/context-menu.png" width="820" alt="Session right-click menu">
+<img src="docs/images/en/context-menu.png" width="820" alt="Session right-click menu">
 
 ### ➕ New session
 Click **`＋ New session`** at the bottom and pick a folder. Here you also set the session name, **Remote connect** (on by default), Add to Managed (optional) and a **Per-session API profile** (optional). Without a profile, the session uses your PC's current login (Claude subscription or Claude API). The "Do you trust this folder?" prompt for a new folder is answered for you, and the name is set automatically.
 
-<img src="docs/images/new-session.png" width="820" alt="New session">
+<img src="docs/images/en/new-session.png" width="820" alt="New session">
 
 <a id="code-mode"></a>
 ### ⚡ Open a new session in Code Mode (v1.4.2)
 Tick **Code Mode (experimental)** in the **New session** window to open just that session in Code Mode.
 
-<img src="docs/images/codemode-new-session.png" width="600" alt="New session - Code Mode">
+<img src="docs/images/en/codemode-new-session.png" width="600" alt="New session - Code Mode">
 
 Normally Claude calls tools one at a time and thinks again after every result. In Code Mode it writes one piece of code that makes several tool calls and runs it in one go. Fewer round trips can mean fewer tokens. A comparison running the same task three times each way is in [this Code Mode experiment post](https://claudecodelab.tistory.com/32) (in Korean).
 
@@ -176,7 +174,7 @@ Normally Claude calls tools one at a time and thinks again after every result. I
 
 The **Mode** column in the session list shows **Normal** (gray) or **Code** (purple) for each row. The mode can only be chosen when you create a session.
 
-<img src="docs/images/codemode-list.png" width="368" alt="Mode column - Normal / Code">
+<img src="docs/images/en/codemode-list.png" width="368" alt="Mode column - Normal / Code">
 
 ### 🌙 To bg
 Sends a running session to the background. Its tab closes, but the session keeps running. A `[MMddHHmm]` timestamp is added in front of its name. Use **Show view** to see it again at any time.
@@ -192,11 +190,11 @@ Turn on a session's **Remote** and CCKit runs `/remote-control`, so you can see 
 4. The panel shows **● On**.
 5. **Control the session from claude.ai/code (web or app).**
 
-<img src="docs/images/remote-1-session.png" width="820" alt="Session conversation"><br>
-<img src="docs/images/remote-2-off.png" width="820" alt="Panel with remote off"><br>
-<img src="docs/images/remote-3-on.png" width="820" alt="Turning remote on"><br>
-<img src="docs/images/remote-4-panel.png" width="820" alt="Panel with remote on"><br>
-<img src="docs/images/remote-5-web.png" width="820" alt="Controlling the session from claude.ai/code">
+<img src="docs/images/en/remote-1-session.png" width="820" alt="Session conversation"><br>
+<img src="docs/images/en/remote-2-off.png" width="820" alt="Panel with remote off"><br>
+<img src="docs/images/en/remote-3-on.png" width="820" alt="Turning remote on"><br>
+<img src="docs/images/en/remote-4-panel.png" width="820" alt="Panel with remote on"><br>
+<img src="docs/images/en/remote-5-web.png" width="820" alt="Controlling the session from claude.ai/code">
 
 <a id="open-by-name"></a>
 ### 📲 Open sessions from the mobile or desktop app (v1.4.1)
@@ -273,7 +271,7 @@ Recent Claude Code versions often reopen a closed session without reattaching re
 
 Sessions created in the Claude Code **desktop app** also appear in CCKit's session list.
 
-<img src="docs/images/desktop-1-row.png" width="820" alt="Desktop app session">
+<img src="docs/images/en/desktop-1-row.png" width="820" alt="Desktop app session">
 
 - The **Type** column shows `Desktop app`.
 - You can set a **Group** and **Manage (★)** like any other session. These are CCKit labels only and do not affect the desktop app.
@@ -286,17 +284,17 @@ Sessions created in the Claude Code **desktop app** also appear in CCKit's sessi
 ### 🔹 Subagents
 When a session runs Task/Agent, its State column changes to **"● Sub N"**. Hover to see how many are at work. Click it to see a popup with the subagents at work. The badge disappears when they finish.
 
-<img src="docs/images/agents.png" width="820" alt="Subagents">
+<img src="docs/images/en/agents.png" width="820" alt="Subagents">
 
 ### ★ Managed sessions / Resume all
 Add the sessions you use often to **Manage (★ gold star)** and they stay in the Managed tab after they close. One click on **`Resume all`** (tray menu) reopens all of them in their folders, conversations included.
 
-<img src="docs/images/managed.png" width="820" alt="Managed sessions">
+<img src="docs/images/en/managed.png" width="820" alt="Managed sessions">
 
 ### 📋 Details · ⚙ Settings · Tray
-<img src="docs/images/detail.png" width="820" alt="Session details"><br>
-<img src="docs/images/settings.png" width="820" alt="Settings"><br>
-<img src="docs/images/tray.png" width="820" alt="Tray menu">
+<img src="docs/images/en/detail.png" width="820" alt="Session details"><br>
+<img src="docs/images/en/settings.png" width="820" alt="Settings"><br>
+<img src="docs/images/en/tray.png" width="820" alt="Tray menu">
 
 - **Session details** (double-click the State column): view and copy the path and session ID, plus every action for that session
 - **Settings:** language (Korean/English/Japanese/Chinese), image paste, terminal window style (tabs or separate windows), restore at login, prevent sleep, keep remote connected while idle
@@ -311,8 +309,8 @@ By default, Claude Code itself **deletes session conversations (jsonl) older tha
 - **Session retention period (Claude Code)** in **Settings** changes Claude Code's retention days (`cleanupPeriodDays`) directly. If you want to keep old sessions, raise it to 365 (one year) or more.
 - Sessions that were clearly removed because the retention period passed are marked with a red **"Expired"** label (in the Managed, Closed and All tabs). Click it to jump to the retention setting.
 
-<img src="docs/images/retention-setting.png" width="820" alt="Session retention setting"><br>
-<img src="docs/images/expired-tabs.png" width="820" alt="Expired label">
+<img src="docs/images/en/retention-setting.png" width="820" alt="Session retention setting"><br>
+<img src="docs/images/en/expired-tabs.png" width="820" alt="Expired label">
 
 ### 🔑 Login check
 If you set an API key long ago, forgot about it and then log in with your Claude.ai subscription, Claude Code uses the key first, and the subscription login seems not to work. The **Login Check** tab under **User Guide** in **Settings** shows the cause and lets you clean it up.
@@ -320,8 +318,8 @@ If you set an API key long ago, forgot about it and then log in with your Claude
 - **API key settings:** check, save or clear the key separately in each of the three places: OS environment variable, `env` in `settings.json`, and `apiKeyHelper`. The order of priority (OS environment variable > `env` > `apiKeyHelper` > subscription login) is explained too.
 - **Subscription (Claude.ai) login status:** shows whether you are logged in, the account and the plan. **Start subscription login** runs `/login` in a new terminal automatically, and that temporary session is cleaned up when the login finishes.
 
-<img src="docs/images/login-check-apikey.png" width="820" alt="API key settings"><br>
-<img src="docs/images/login-check-subscription.png" width="820" alt="Subscription login status">
+<img src="docs/images/en/login-check-apikey.png" width="820" alt="API key settings"><br>
+<img src="docs/images/en/login-check-subscription.png" width="820" alt="Subscription login status">
 
 <a id="session-api"></a><a id="third-party-api"></a>
 ### 🌐 Per-session API settings - a different key and model for each session
@@ -334,31 +332,31 @@ For each session folder, use an **[OpenRouter](https://openrouter.ai) key** to r
 
 **1) Add an OpenRouter profile** - get a key (`sk-or-v1-...`) at [openrouter.ai](https://openrouter.ai) and add credits. Then open the **Per-session API** tab at the left of the panel, enter a **name, model and API key** under **OpenRouter API key profile**, and click **Add**. In the model box, typing part of a name (for example `luna`) finds it in the list. Choose with `↑` `↓` and confirm with `Enter`.
 
-<img src="docs/images/session-api-1-openrouter.png" width="820" alt="Adding an OpenRouter profile - model autocomplete">
+<img src="docs/images/en/session-api-1-openrouter.png" width="820" alt="Adding an OpenRouter profile - model autocomplete">
 
 **2) Add an Anthropic profile** - enter the key (`sk-ant-...`) from [platform.claude.com](https://platform.claude.com) under **Anthropic API key profile**. Typing part of a name in the model box, such as `son` or `opus`, finds it in the list of Claude models.
 
-<img src="docs/images/session-api-2-anthropic.png" width="820" alt="Adding an Anthropic profile - model autocomplete">
+<img src="docs/images/en/session-api-2-anthropic.png" width="820" alt="Adding an Anthropic profile - model autocomplete">
 
 **3) Profile list** - both kinds of profiles appear in one list. **Edit** loads a profile into the boxes above so you can change it. Folders that use the profile switch to the new key and model as well. Select a row to see the sessions that use that profile below.
 
-<img src="docs/images/session-api-3-list.png" width="820" alt="Profile list and sessions using it">
+<img src="docs/images/en/session-api-3-list.png" width="820" alt="Profile list and sessions using it">
 
 **4) Apply to a session** - **right-click** a session row and choose a profile under **Per-session API**. The profile in use gets a check mark (✓), and `[profile name]` appears next to the menu name. To undo, choose **None** or click **Remove from selected session** below the tab.
 
-<img src="docs/images/session-api-4-menu.png" width="820" alt="Right-click menu - Per-session API">
+<img src="docs/images/en/session-api-4-menu.png" width="820" alt="Right-click menu - Per-session API">
 
 **5) Restart** - if a session is open in that folder, CCKit asks whether to restart it now. Click **Yes** to close and reopen it. The conversation continues, and the model switches to the new setting.
 
-<img src="docs/images/session-api-5-restart.png" width="820" alt="Restart confirmation">
+<img src="docs/images/en/session-api-5-restart.png" width="820" alt="Restart confirmation">
 
 **Use it in a new session right away** - choose a profile under **Per-session API profile** at the bottom of the **＋ New session** window, and the session starts with that key and model. Choosing a profile unticks **Remote connect** automatically, because sessions that use a key cannot use remote control.
 
-<img src="docs/images/session-api-6-new-session.png" width="820" alt="New session - choosing a per-session API profile">
+<img src="docs/images/en/session-api-6-new-session.png" width="820" alt="New session - choosing a per-session API profile">
 
 **When it is running** - the registered model name appears at the top of the session and in the status line. `API Usage Billing` means the profile is in effect.
 
-<img src="docs/images/session-api-7-running.png" width="820" alt="Session running on the Luna model">
+<img src="docs/images/en/session-api-7-running.png" width="820" alt="Session running on the Luna model">
 
 **Good to know**
 | Feature | Key-based session (OpenRouter, Anthropic) |
@@ -383,11 +381,11 @@ CCKit news and update announcements are posted on the [CCKit news board at hull.
 
 **1) Notices page** - the **Notices** menu at the left of the panel. Each post shows its **Type** (Notice or News) and **State** (New or Read). Click a title to open the post in your browser. Unread posts add a count to the menu, such as `Notices (2)`.
 
-<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/notice-1-page.png" width="820" alt="Notices page">
+<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/en/notice-1-page.png" width="820" alt="Notices page">
 
 **2) News popup** - when there are new posts, a popup tells you as the panel opens.
 
-<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/notice-2-popup.png" width="460" alt="News popup">
+<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/en/notice-2-popup.png" width="460" alt="News popup">
 
 | Button | What it does |
 |---|---|
@@ -397,12 +395,12 @@ CCKit news and update announcements are posted on the [CCKit news board at hull.
 
 **3) Notice bar** - the titles and a preview of posts pinned as "Notice" on the board appear at the very bottom of the panel. With several posts, it scrolls up every few seconds. Click to open the post.
 
-<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/notice-3-ticker.png" width="820" alt="Notice bar">
+<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/en/notice-3-ticker.png" width="820" alt="Notice bar">
 
 - The **⏸ pause** button next to `Notice` stops the scrolling. After the number of days you set (**3 days** by default), it starts again on its own.
 - The **⚙ gear** next to it jumps to the Notices section of Settings, where you can change the number of days.
 
-<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/notice-4-settings.png" width="820" alt="Settings - Notices">
+<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/en/notice-4-settings.png" width="820" alt="Settings - Notices">
 
 > If you are offline or the board cannot be reached, CCKit runs as usual. The Notices page shows the last list it received.
 
@@ -411,7 +409,7 @@ CCKit news and update announcements are posted on the [CCKit news board at hull.
 
 When an **update with major changes** comes out (a version where the first or middle number goes up, such as 1.3 to 1.4), CCKit shows a popup every time it starts.
 
-<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/update-1-popup.png" width="460" alt="Update popup">
+<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/en/update-1-popup.png" width="460" alt="Update popup">
 
 | Button | What it does |
 |---|---|
@@ -421,7 +419,7 @@ When an **update with major changes** comes out (a version where the first or mi
 
 After **Update now**, the Settings screen shows the download progress, then the install progress.
 
-<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/update-2-progress.png" width="820" alt="Update progress">
+<img src="https://raw.githubusercontent.com/hull-kr/Claude-Code-Kit/main/docs/images/en/update-2-progress.png" width="820" alt="Update progress">
 
 - During the install, CCKit **keeps running** while it unpacks the new files, and stops **for only a few seconds at the end** before starting again as the new version.
 - Small fixes (versions where only the last number goes up, such as 1.4.0 to 1.4.1) show only a tray notification, without a popup. Updating is up to you.
@@ -434,12 +432,12 @@ ccd = claude --dangerously-skip-permissions
 ```
 Type `ccd` in any folder and Claude Code starts **with permission prompts skipped (bypass permissions on)**. Claude Code will then run commands and edit files **without asking first**, so use it only in folders where you accept that risk.
 
-<img src="docs/images/ccd-cmd.png" width="820" alt="Typing ccd"><br>
-<img src="docs/images/ccd-run.png" width="820" alt="Result of running ccd">
+<img src="docs/images/en/ccd-cmd.png" width="820" alt="Typing ccd"><br>
+<img src="docs/images/en/ccd-run.png" width="820" alt="Result of running ccd">
 
 Install or remove it with the **Use the ccd command** checkbox under **Session restore** in **Settings**. When ticked, CCKit creates `ccd.cmd` and adds it to PATH automatically. Unticking it removes the command.
 
-<img src="docs/images/ccd-setting.png" width="820" alt="Turning ccd on or off in Settings">
+<img src="docs/images/en/ccd-setting.png" width="820" alt="Turning ccd on or off in Settings">
 
 ---
 
