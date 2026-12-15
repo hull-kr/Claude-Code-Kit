@@ -21,6 +21,8 @@ Instead of typing `/remote-control`, `/bg`, `/rename`, `claude --resume` or `cla
   <sub>🍎 Looking for the Mac version? <a href="https://github.com/hull-kr/Claude-Code-Kit-Mac">Get it here</a>.</sub>
 </p>
 
+> 🆕 **v1.4.4 - Cleaner English, Chinese and Japanese screens**: folder paths no longer show `₩` instead of `\` (each language now uses its own UI font). Cut-off text in the bottom buttons, column headers, the "Switch to CLI" pill, the notice bar and the session retention box is fixed. The Korean screen is unchanged.
+>
 > 🆕 **v1.4.3 - Remote control comes back, and commands to turn on remote or close a session**: reopen a session that you closed with remote control on, and **remote control turns on again**. Recent Claude Code versions often reopen such sessions without it, so CCKit turns it back on. From the app you can also say **"Turn on remote for the my-project session with CCKit"** or **"Close the my-project session with CCKit"** (`CCKit.exe --remote <name>`, `--close <name>`). See [Remote control revival and the remote/close commands](#remote-revive).
 >
 > **v1.4.2 - Open a new session in Code Mode**: in the **New session** window you can turn on Claude Code's experimental **Code Mode** for that one session. The **Mode** column in the session list shows Normal or Code. See [Open a new session in Code Mode](#code-mode).
@@ -65,6 +67,9 @@ What you used to type in the terminal, as panel buttons:
    CCKit is **free software, so the installer is not code-signed** (signing requires a paid certificate).
    Windows shows this warning for any unsigned program. If you are comfortable running it,
    click **More info**, then **Run anyway**.
+
+   <img src="docs/images/en/smartscreen.png" width="720" alt="Windows protected your PC - More info, Run anyway">
+
 3. **Choose prerequisites** - tick the programs you want installed (see below).
 4. After installing, double-click the tray icon (or the desktop icon) to open the panel.
 
