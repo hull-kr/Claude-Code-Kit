@@ -4,6 +4,40 @@
 
 > ### 🇰🇷 [한글 사용자는 여기를 눌러 한글 설명서를 보세요](README.ko.md)
 
+**Why it was built** - CCKit is a tool made by a Claude Code and AI agent instructor who got fed up with installation. Claude Code is meant to be used in the terminal (CLI), but non-developers who were new to it often ran into trouble during installation, and each time it could eat **2-3 hours** out of the actual class time. So it was made to set everything up with a single installer, and as it was used, session management and many other features became necessary too - it is still being updated with new features.
+
+### ⭐ Features at a glance
+
+| Area | Feature | In one line |
+|---|---|---|
+| Setup | 🧩 **Prerequisite installer** | The installer downloads Node.js, Git, Python and Claude Code from their official sites and registers PATH |
+| Setup | 🛠️ **Register / repair PATH** | When `claude` or `node` can't be found, finds where they are installed and adds them to PATH again |
+| Setup | ⌨️ **ccd shortcut** | Type `ccd` in any folder to start Claude Code without permission prompts |
+| Login&nbsp;·&nbsp;API | 🔑 **Login Check** | Check and start your subscription login, check, save or clear API keys |
+| Login&nbsp;·&nbsp;API | 🌐 **Per-session API** | Save OpenRouter and Anthropic API keys as profiles and open each session (folder) with its own key and model |
+| Open | ➕ **＋ New session** | Create a session in one step with folder, name, remote control, Managed and API profile |
+| Open | ⚡ **Code Mode** | Open a new session in Claude Code's experimental Code Mode |
+| Open | 📂 **Open closed sessions** | Pick a closed session from the list and continue the conversation, no `claude --resume` typing |
+| Open | ★ **Managed · Resume all** | Keep your regular sessions in Managed and reopen them all at once |
+| Open | 🔄 **Restore after reboot** | Sessions that were open before a reboot reopen when you sign in |
+| Open | 📲 **Open sessions from the app** | Say "open the ○○ session with CCKit" in the mobile or desktop app and it opens on your PC |
+| Manage | 🗂️ **Control panel** | Managed, Open, Closed and All tabs, state colors, act on many sessions at once |
+| Manage | ✏️ **Rename** | Double-click the title to rename a session (`/rename`) |
+| Manage | 🏷️ **Groups · search** | Put sessions in groups and find them by title, folder or group |
+| Manage | 🖱️ **Right-click menu** | Restart, remote control, Managed, To bg, Open folder, Copy session ID and more in one place |
+| Manage | 🌙 **To bg · Show view** | Send a session to the background without a window and bring it back on screen when needed |
+| Manage | 🔹 **Subagents** | Click "Sub N" in the State column to list the agents at work |
+| Manage | 🖥️ **Desktop app sessions** | Claude Code desktop app sessions show up in the list, with a Switch to CLI guide |
+| Manage | ⏳ **Retention · Expired** | Change how long Claude Code keeps conversations, deleted sessions are marked "Expired" |
+| Manage | 🧹 **Clean empty** | Remove leftover sessions with no conversation in one go |
+| Remote | 📱 **Remote control** | Control this PC's sessions from your phone or the web (claude.ai/code), one toggle on or off |
+| Remote | 🔁 **Remote control revival** | A session closed with remote control on gets it back when reopened |
+| Remote | 💤 **Sleep prevention · remote keep-alive** | Keeps the PC awake so remote control doesn't drop, and keeps idle remote sessions connected |
+| Extras | 🖼️ **Image paste** | After a screenshot, `Ctrl+Shift+V` saves the image and types its path in the terminal |
+| Extras | 📢 **Notices · update alerts** | Read CCKit news inside the panel, install big updates right from a popup |
+| Extras | 🌐 **Languages** | 한국어 / English / 日本語 / 中文 |
+
+
 **Run the everyday [Claude Code](https://claude.com/claude-code) CLI commands from a Windows control panel, one click at a time.**
 
 Instead of typing `/remote-control`, `/bg`, `/rename`, `claude --resume` or `claude agents` in each terminal, use the control panel that lives in your system tray to **open, close and manage sessions, send them to the background, and control them remotely from your phone or the web**.
@@ -99,34 +133,6 @@ If that does not help, click **Register / repair PATH** in **Settings**. It sear
 <img src="docs/images/en/settings-prereq.png" width="820" alt="Settings - prerequisites">
 
 The Settings screen shows, for each program, **whether it is installed, its version and whether it is the latest**. **Reinstall** replaces it with the latest release at any time.
-
----
-
-## ⭐ Features at a glance
-
-| Feature | In one line |
-|---|---|
-| 🖼️ **Image paste** | `Ctrl+Shift+V` saves the clipboard image and types its path |
-| 🗂️ **Control panel** | Open, close and manage sessions, with state colors, multi-select and sorting |
-| 🖱️ **Right-click menu** | Everything you can do with one session (restart, remote, manage, to bg, rename...) grouped in one menu |
-| ➕ **New session** | Create a session in one step with folder, name, remote and managed options |
-| ⚡ **Code Mode** | Open a new session in Claude Code's experimental Code Mode; it stays on when you resume the session |
-| 🌙 **To bg** | Send a running session to the background (the window closes, the session keeps running) |
-| 📱 **Remote control** | Control this PC's sessions from your phone or the web (claude.ai/code) |
-| 📲 **Open sessions from the app** | Tell any session open in the mobile or desktop app "Open the ○○ session with CCKit", and the closed session opens and appears in the app's list (`CCKit.exe --open <name>`) |
-| 🔁 **Remote control revival** | A session closed with remote control on gets it back when reopened. Commands to turn on remote (`--remote`) and close a session (`--close`) |
-| 🖥️ **Desktop app sessions** | Claude Code desktop app sessions appear in the list, groups and Managed tab; **Switch to CLI** explains how to move them to the terminal |
-| 🔹 **Subagents** | Click "Sub N" in the State column to list the agents at work |
-| ★ **Managed / Resume all** | Favorite sessions, restored all at once |
-| 🔄 **Restore after reboot** | Sessions that were open before a reboot reopen when you sign in |
-| 🧩 **Prerequisite installer** | Installs Node.js, Git, Python and Claude Code straight from the official sites |
-| ⏳ **Session retention and Expired label** | Change how long Claude Code keeps conversations, and see at once which sessions were removed because they expired |
-| 🔑 **Login check** | Check, save or clear API keys (environment variables, settings.json), and check or start your subscription login |
-| 🌐 **Per-session API settings** | Save OpenRouter keys (GPT and other models) and Anthropic API keys as profiles, then apply or remove them per folder from the right-click menu. Locked to the registered model |
-| 🔍 **Session search** | Find sessions by title, folder or group, within the current tab and selected group; the search text stays when you switch tabs |
-| 📢 **Notices** | CCKit news in the Notices page, a popup and a notice bar at the bottom. "Don't show today", and pausing the bar (resumes after 3 days by default) |
-| 🔔 **Update alerts** | Major updates (such as 1.3 to 1.4) show a popup at every start, and one click installs them. "Hide for 24 hours". CCKit stops for only a few seconds at the end of the install |
-| 🌐 **Languages** | 한국어 / English / 日本語 / 中文 |
 
 ---
 
