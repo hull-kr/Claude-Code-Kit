@@ -9,7 +9,7 @@
 
 Claude Code 를 감싸 주는 도구는 이미 여럿 있습니다. 대부분 **Claude Code 를 이미 깔고 로그인한 개발자**가 여러 작업을 동시에 돌리도록 돕습니다. CCKit 은 그보다 앞 단계, **처음 쓰는 사람이 막히는 곳**에서 출발했습니다.
 
-| 항목 | CCKit | [Orca](https://github.com/stablyai/orca) | [ittop](https://github.com/pottz91/ittop) | [claudectl](https://pypi.org/project/claudectl/) |
+| 항목 | CCKit | Orca | ittop | claudectl |
 |---|---|---|---|---|
 | 형태 | 트레이 + 패널, Windows Terminal 그대로 사용 | 여러 에이전트를 같이 돌리는 작업대(앱) | 터미널을 품은 데스크톱 앱 | 명령창 안의 텍스트 화면 |
 | 운영체제 | Windows · Mac | Windows · Mac · Linux | Windows · Mac | Windows |
