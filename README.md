@@ -16,23 +16,23 @@ There are already several tools that wrap Claude Code. Most of them help **devel
 | Form | Tray + panel, keeps using Windows Terminal | Workbench that runs many agents together (app) | Desktop app with a built-in terminal | Text screen inside the console |
 | OS | Windows, Mac | Windows, Mac, Linux | Windows, Mac | Windows |
 | Installing Node.js, Git, Claude Code and setting PATH | Done by one installer | Install by hand | Install by hand | Install by hand |
-| `claude` command not found | Registers and repairs PATH | Not described | Not described | Only auto-detects it |
-| Reopening a closed session (`claude --resume`) | Click it in the list | Not described | Only offers to relaunch the last one | List, search, favorites |
-| Restoring sessions after a reboot | Reopens the sessions that were open | Not described | No | Not described |
-| Remote (phone, web) | Revives official remote control; open and close from the app | Its own phone app (beta) | Not described | Not described |
-| Getting a screenshot into the terminal | `Ctrl+Shift+V` image paste | Not described | Not described | Not described |
-| A different API key and model per session | Per-session API settings | Not described | Start command only | Model and effort only |
-| Running many tasks at once | Several sessions in tabs or windows | A git worktree per task | Tiled terminals in one window | Not described |
-| Waiting-for-input alerts | No | Status display | Windows notification | Not described |
+| `claude` command not found | Registers and repairs PATH | No | No | Only auto-detects it |
+| Reopening a closed session (`claude --resume`) | Click it in the list | No | Only offers to relaunch the last one | List, search, favorites |
+| Restoring sessions after a reboot | Reopens the sessions that were open | No | No | No |
+| Remote (phone, web) | Revives official remote control; open and close from the app | Its own phone app (beta) | No | No |
+| Getting a screenshot into the terminal | `Ctrl+Shift+V` image paste | No | No | No |
+| A different API key and model per session | Per-session API settings | No | Start command only | Model and effort only |
+| Running many tasks at once | Several sessions in tabs or windows | A git worktree per task | Tiled terminals in one window | No |
+| Waiting-for-input alerts | No | Status display | Windows notification | No |
 | Diff view, in-app browser | No | Yes | File preview | No |
-| CLAUDE.md, MCP management | No | Not described | Not described | Auto-generates CLAUDE.md, shows MCP status |
-| Screen languages | 한국어, English, 日本語, 中文 | No Korean described | No Korean described | English |
-| Notices, updates | In-panel notices, auto-update | Auto-update | Auto-update | Not described |
+| CLAUDE.md, MCP management | No | No | No | Auto-generates CLAUDE.md, shows MCP status |
+| Screen languages | 한국어, English, 日本語, 中文 | English | English | English |
+| Notices, updates | In-panel notices, auto-update | Auto-update | Auto-update | No |
 | Price | Free | Free (open source) | Free (open source) | Free (open source) |
 
 If you need a development workbench that runs many agents at once, Orca is the right fit, and it works alongside CCKit. CCKit focuses on **getting through installation and never losing the sessions you were working in**.
 
-<sub>Compared against each tool's public descriptions as of December 2026. The other tools update often, so check them for their latest features. claudectl has since been renamed archeus.</sub>
+<sub>As of December 2026. The other tools update often. claudectl has since been renamed archeus.</sub>
 
 ### ⭐ Features at a glance
 
