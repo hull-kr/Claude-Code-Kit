@@ -13,9 +13,9 @@ There are already several tools that wrap Claude Code. Most of them help **devel
 
 | Tool | What it is | What it does well |
 |---|---|---|
-| **Tool A** | A workbench that runs many agents side by side (Windows, Mac, Linux; very widely used) | A git worktree per task, diff view, in-app browser, phone app, scheduled automation |
-| **Tool B** | A desktop app with a built-in terminal (Windows, Mac) | Several terminals tiled in one window, waiting-for-input alerts |
-| **Tool C** | A text-screen session manager inside the console (Windows) | Session search and favorites, auto-generated CLAUDE.md |
+| **Tool&nbsp;A** | A workbench that runs many agents side by side (Windows, Mac, Linux; very widely used) | A git worktree per task, diff view, in-app browser, phone app, scheduled automation |
+| **Tool&nbsp;B** | A desktop app with a built-in terminal (Windows, Mac) | Several terminals tiled in one window, waiting-for-input alerts |
+| **Tool&nbsp;C** | A text-screen session manager inside the console (Windows) | Session search and favorites, auto-generated CLAUDE.md |
 | **CCKit** | A tray helper that keeps using Windows Terminal (Windows, Mac) | From installation to keeping your sessions safe - see below |
 
 | Where first-time users get stuck | CCKit | Tools A, B, C (per their public descriptions) |
