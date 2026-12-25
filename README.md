@@ -6,6 +6,33 @@
 
 **Why it was built** - CCKit is a tool made by a Claude Code and AI agent instructor who got fed up with installation. Claude Code is meant to be used in the terminal (CLI), but non-developers who were new to it often ran into trouble during installation, and each time it could eat **2-3 hours** out of the actual class time. So it was made to set everything up with a single installer, and as it was used, session management and many other features became necessary too - it is still being updated with new features.
 
+<a id="compare"></a>
+### 🆚 How is it different from similar tools?
+
+There are already several tools that wrap Claude Code. Most of them help **developers who have already installed Claude Code and signed in** run many tasks at once. CCKit starts one step earlier - **where first-time users get stuck**.
+
+| Tool | What it is | What it does well |
+|---|---|---|
+| **Tool A** | A workbench that runs many agents side by side (Windows, Mac, Linux; very widely used) | A git worktree per task, diff view, in-app browser, phone app, scheduled automation |
+| **Tool B** | A desktop app with a built-in terminal (Windows, Mac) | Several terminals tiled in one window, waiting-for-input alerts |
+| **Tool C** | A text-screen session manager inside the console (Windows) | Session search and favorites, auto-generated CLAUDE.md |
+| **CCKit** | A tray helper that keeps using Windows Terminal (Windows, Mac) | From installation to keeping your sessions safe - see below |
+
+| Where first-time users get stuck | CCKit | Tools A, B, C (per their public descriptions) |
+|---|---|---|
+| Installing Node.js, Git and Claude Code, and setting PATH | Done by one installer | Must be installed by hand first |
+| `claude` command not found | Registers and repairs PATH | Not described |
+| Reopening a closed session (`claude --resume`) | Click it in the list | Tool C has it |
+| All sessions gone after a reboot | Reopens the sessions that were open | Not described |
+| Remote control comes back off | Turns remote back on; open and close from the app | Tool A has its own phone app |
+| Getting a screenshot into the terminal | `Ctrl+Shift+V` image paste | Not described |
+| A different API key and model per session | Per-session API settings | Tool C picks the model only |
+| An English-only screen | 한국어, English, 日本語, 中文 | No Korean screen described |
+
+If you need a development workbench that runs many agents at once, Tool A is the right fit, and it works alongside CCKit. CCKit focuses on **getting through installation and never losing the sessions you were working in**.
+
+<sub>Compared against each tool's public descriptions as of December 2026. The other tools update often, so check them for their latest features.</sub>
+
 ### ⭐ Features at a glance
 
 | Area | Feature | In one line |
