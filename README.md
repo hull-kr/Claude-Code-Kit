@@ -11,7 +11,7 @@
 
 There are already several tools that wrap Claude Code. Most of them help **developers who have already installed Claude Code and signed in** run many tasks at once. CCKit starts one step earlier - **where first-time users get stuck**.
 
-| Item | CCKit | [Orca](https://github.com/stablyai/orca) | [ittop](https://github.com/pottz91/ittop) | [claudectl](https://pypi.org/project/claudectl/) |
+| Item | CCKit | Orca | ittop | claudectl |
 |---|---|---|---|---|
 | Form | Tray + panel, keeps using Windows Terminal | Workbench that runs many agents together (app) | Desktop app with a built-in terminal | Text screen inside the console |
 | OS | Windows, Mac | Windows, Mac, Linux | Windows, Mac | Windows |
