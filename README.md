@@ -11,27 +11,28 @@
 
 There are already several tools that wrap Claude Code. Most of them help **developers who have already installed Claude Code and signed in** run many tasks at once. CCKit starts one step earlier - **where first-time users get stuck**.
 
-| Tool | What it is | What it does well |
-|---|---|---|
-| **Tool&nbsp;A** | A workbench that runs many agents side by side (Windows, Mac, Linux; very widely used) | A git worktree per task, diff view, in-app browser, phone app, scheduled automation |
-| **Tool&nbsp;B** | A desktop app with a built-in terminal (Windows, Mac) | Several terminals tiled in one window, waiting-for-input alerts |
-| **Tool&nbsp;C** | A text-screen session manager inside the console (Windows) | Session search and favorites, auto-generated CLAUDE.md |
-| **CCKit** | A tray helper that keeps using Windows Terminal (Windows, Mac) | From installation to keeping your sessions safe - see below |
+| Item | CCKit | [ittop](https://github.com/pottz91/ittop) | [claudectl](https://pypi.org/project/claudectl/) | [Orca](https://github.com/stablyai/orca) |
+|---|---|---|---|---|
+| Form | Tray + panel, keeps using Windows Terminal | Desktop app with a built-in terminal | Text screen inside the console | Workbench that runs many agents together (app) |
+| OS | Windows, Mac | Windows, Mac | Windows | Windows, Mac, Linux |
+| Installing Node.js, Git, Claude Code and setting PATH | Done by one installer | Install by hand | Install by hand | Install by hand |
+| `claude` command not found | Registers and repairs PATH | Not described | Only auto-detects it | Not described |
+| Reopening a closed session (`claude --resume`) | Click it in the list | Only offers to relaunch the last one | List, search, favorites | Not described |
+| Restoring sessions after a reboot | Reopens the sessions that were open | No | Not described | Not described |
+| Remote (phone, web) | Revives official remote control; open and close from the app | Not described | Not described | Its own phone app (beta) |
+| Getting a screenshot into the terminal | `Ctrl+Shift+V` image paste | Not described | Not described | Not described |
+| A different API key and model per session | Per-session API settings | Start command only | Model and effort only | Not described |
+| Running many tasks at once | Several sessions in tabs or windows | Tiled terminals in one window | Not described | A git worktree per task |
+| Waiting-for-input alerts | No | Windows notification | Not described | Status display |
+| Diff view, in-app browser | No | File preview | No | Yes |
+| CLAUDE.md, MCP management | No | Not described | Auto-generates CLAUDE.md, shows MCP status | Not described |
+| Screen languages | 한국어, English, 日本語, 中文 | No Korean described | English | No Korean described |
+| Notices, updates | In-panel notices, auto-update | Auto-update | Not described | Auto-update |
+| Price | Free | Free (open source) | Free (open source) | Free (open source) |
 
-| Where first-time users get stuck | CCKit | Tools A, B, C (per their public descriptions) |
-|---|---|---|
-| Installing Node.js, Git and Claude Code, and setting PATH | Done by one installer | Must be installed by hand first |
-| `claude` command not found | Registers and repairs PATH | Not described |
-| Reopening a closed session (`claude --resume`) | Click it in the list | Tool C has it |
-| All sessions gone after a reboot | Reopens the sessions that were open | Not described |
-| Remote control comes back off | Turns remote back on; open and close from the app | Tool A has its own phone app |
-| Getting a screenshot into the terminal | `Ctrl+Shift+V` image paste | Not described |
-| A different API key and model per session | Per-session API settings | Tool C picks the model only |
-| An English-only screen | 한국어, English, 日本語, 中文 | No Korean screen described |
+If you need a development workbench that runs many agents at once, Orca is the right fit, and it works alongside CCKit. CCKit focuses on **getting through installation and never losing the sessions you were working in**.
 
-If you need a development workbench that runs many agents at once, Tool A is the right fit, and it works alongside CCKit. CCKit focuses on **getting through installation and never losing the sessions you were working in**.
-
-<sub>Compared against each tool's public descriptions as of December 2026. The other tools update often, so check them for their latest features.</sub>
+<sub>Compared against each tool's public descriptions as of December 2026. The other tools update often, so check them for their latest features. claudectl has since been renamed archeus.</sub>
 
 ### ⭐ Features at a glance
 
