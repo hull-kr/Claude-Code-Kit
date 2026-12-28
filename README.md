@@ -55,6 +55,7 @@ If you need a development workbench that runs many agents at once, Orca is the r
 | Manage | 🖱️ **Right-click menu** | Restart, remote control, Managed, To bg, Open folder, Copy session ID and more in one place |
 | Manage | 🌙 **To bg · Show view** | Send a session to the background without a window and bring it back on screen when needed |
 | Manage | 🔹 **Subagents** | Click "Sub N" in the State column to list the agents at work |
+| Manage | 🧑‍💻 **VS Code terminal sessions** | Sessions started in a VS Code terminal get rename, remote, close, restart and image paste; closed sessions can be opened in VS Code |
 | Manage | 🖥️ **Desktop app sessions** | Claude Code desktop app sessions show up in the list, with a Switch to CLI guide |
 | Manage | ⏳ **Retention · Expired** | Change how long Claude Code keeps conversations, deleted sessions are marked "Expired" |
 | Manage | 🧹 **Clean empty** | Remove leftover sessions with no conversation in one go |
@@ -83,9 +84,11 @@ Instead of typing `/remote-control`, `/bg`, `/rename`, `claude --resume` or `cla
   <sub>🍎 Looking for the Mac version? <a href="https://github.com/hull-kr/Claude-Code-Kit-Mac">Get it here</a>.</sub>
 </p>
 
+> 🆕 **v1.4.5 - VS Code terminal sessions and "Open in VS Code"**: sessions started in a VS Code terminal now get **rename, remote on/off, close, restart and image paste** in place, just like Windows Terminal sessions. Right-click a closed session and choose **Open in VS Code** to open its folder in VS Code and continue in a terminal there. Closing a session also closes its terminal tab, so empty tabs don't pile up. Also fixed: reinstalling Git now reports a failure if the version didn't change (and asks you to close Git Bash first), and the installer no longer shows a pre-release number as the latest Git version. See [VS Code terminal sessions](#vscode).
+>
 > 🆕 **v1.4.4 - Cleaner English, Chinese and Japanese screens**: folder paths no longer show `₩` instead of `\` (each language now uses its own UI font). Cut-off text in the bottom buttons, column headers, the "Switch to CLI" pill, the notice bar and the session retention box is fixed. The Korean screen is unchanged.
 >
-> 🆕 **v1.4.3 - Remote control comes back, and commands to turn on remote or close a session**: reopen a session that you closed with remote control on, and **remote control turns on again**. Recent Claude Code versions often reopen such sessions without it, so CCKit turns it back on. From the app you can also say **"Turn on remote for the my-project session with CCKit"** or **"Close the my-project session with CCKit"** (`CCKit.exe --remote <name>`, `--close <name>`). See [Remote control revival and the remote/close commands](#remote-revive).
+> **v1.4.3 - Remote control comes back, and commands to turn on remote or close a session**: reopen a session that you closed with remote control on, and **remote control turns on again**. Recent Claude Code versions often reopen such sessions without it, so CCKit turns it back on. From the app you can also say **"Turn on remote for the my-project session with CCKit"** or **"Close the my-project session with CCKit"** (`CCKit.exe --remote <name>`, `--close <name>`). See [Remote control revival and the remote/close commands](#remote-revive).
 >
 > **v1.4.2 - Open a new session in Code Mode**: in the **New session** window you can turn on Claude Code's experimental **Code Mode** for that one session. The **Mode** column in the session list shows Normal or Code. See [Open a new session in Code Mode](#code-mode).
 >
@@ -304,6 +307,26 @@ Recent Claude Code versions often reopen a closed session without reattaching re
 - The session is closed **only when it is idle and nothing is being typed in its input box**. Otherwise it is left open and you are told why.
 - Background sessions and desktop app sessions are not closed by this command. Close them from the panel or the app.
 - Sessions are found the same way as with `--open` (name or session ID), including what happens when names are shared. The result is shown as a tray notification.
+
+<a id="vscode"></a>
+### 🧑‍💻 VS Code terminal sessions (v1.4.5)
+
+Sessions you start with `claude` or `ccd` in a VS Code terminal (including VS Code forks such as Cursor and Windsurf) show up in the list and get the same actions as Windows Terminal sessions, **in place**. CCKit does not open a new window or move the session to Windows Terminal.
+
+<img src="docs/images/en/vscode-1-menu.png" width="820" alt="Right-click menu of a VS Code terminal session">
+
+- **Rename, Remote on/off**: typed straight into the VS Code terminal. The session keeps running as the same process.
+- **Close**: ends Claude Code with `/exit` and closes **the terminal tab too**. If something else is running in that tab, the tab is kept.
+- **Restart session**: closes it and opens it again in the same VS Code window.
+- **Image paste**: press `Ctrl`+`Shift`+`V` over the terminal to save the picture and type its path. Over the editor, VS Code's own paste (for example into Markdown) works as usual.
+- **To bg and Show wt (bring terminal to front)** don't apply to VS Code sessions. They are hidden or grayed out in the menu.
+
+<img src="docs/images/en/vscode-4-paste.png" width="820" alt="Image paste in a VS Code terminal">
+
+**Open a closed session in VS Code**: right-click a closed session and choose **Open in VS Code**. CCKit opens the session's folder in VS Code and continues the conversation in a terminal (`claude --resume`). If VS Code restored an empty terminal when it started, CCKit uses that one; otherwise it creates a new terminal. The menu item is hidden when VS Code is not installed.
+
+<img src="docs/images/en/vscode-2-open.png" width="820" alt="Closed session menu - Open in VS Code"><br>
+<img src="docs/images/en/vscode-3-session.png" width="820" alt="Session continued in a VS Code terminal">
 
 <a id="desktop-sessions"></a>
 ### 🖥️ Desktop app sessions (v1.4.1)
